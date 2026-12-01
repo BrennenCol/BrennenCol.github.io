@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mud &amp; Crowns: a medieval life simulator</title>
+<meta name="description" content="Mud & Crowns is a medieval life simulator for iPhone. Be born a serf and climb, one year at a time, to the throne.">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="style.css">
+</head><body><main>
+<div class="hero">
+<img class="icon" src="icons/icon-512.png" alt="">
+<h1>Mud &amp; Crowns</h1>
+<p class="tag">A medieval life simulator. Rise from serf to king.</p>
+<a class="store" id="store" href="#">Download on the App Store</a>
+</div>
+<div class="shots">
+<img src="img/rise.jpg" alt="Rise from serf to king">
+<img src="img/year.jpg" alt="Live your life one year at a time">
+<img src="img/legend.jpg" alt="Become a legend">
+</div>
+<p class="note"><b>Played the free web version?</b> It has closed. Mud &amp; Crowns now lives on the App Store, where it gets every new update.</p>
+<footer><a href="support.html">Help and support</a> · <a href="privacy.html">Privacy policy</a></footer>
+</main>
+<script>
+// Finds the game's App Store page by its app ID; if the App Store can't be reached, the button says how to find it instead.
+var found = false;
+function mcApp(d) { try { var r = d && d.results && d.results[0]; if (r && r.trackViewUrl) { document.getElementById('store').href = r.trackViewUrl; found = true; } } catch (e) { } }
+setTimeout(function () { if (found) return; var a = document.getElementById('store'); a.removeAttribute('href'); a.className = 'store off'; a.textContent = 'Search “Mud & Crowns” on the App Store'; }, 5000);
+</script>
+<script async src="https://itunes.apple.com/lookup?bundleId=com.brennencol.mudcrowns&country=us&callback=mcApp"></script>
+</body></html>
