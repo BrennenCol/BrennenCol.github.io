@@ -1,4 +1,77 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mud &amp; Crowns</title><meta http-equiv="refresh" content="0; url=Mud-Crowns/"><link rel="canonical" href="https://brennencol.github.io/Mud-Crowns/">
-</head><body style="background:#f2e7c9;font:19px Georgia,serif;text-align:center;padding:40px"><a href="Mud-Crowns/">Mud &amp; Crowns</a></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collins Forge: independent games</title>
+<meta name="description" content="Collins Forge LLC is a small independent game studio in Illinois. We make Mud & Crowns, a medieval life game for iPhone.">
+<link rel="icon" href="img/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root { --bg: #f2e7c9; --card: #fbf4e0; --ink: #2b1d12; --red: #9b1f12; --rule: #c7b086; --soft: #6b5a44; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 19px/1.55 'EB Garamond', Georgia, serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 18px 56px; }
+  header { text-align: center; padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
+  .mark { width: 64px; height: 64px; display: block; margin: 0 auto 8px; }
+  h1 { font-family: 'UnifrakturMaguntia', serif; font-weight: 400; color: var(--red); font-size: 54px; line-height: 1.05; margin: 0; }
+  .tag { font-family: 'IM Fell English SC', Georgia, serif; font-size: 20px; color: var(--soft); margin: 6px 0 0; }
+  h2 { font-family: 'IM Fell English SC', Georgia, serif; font-weight: 400; font-size: 26px; margin: 34px 0 12px; }
+  .game { display: flex; gap: 18px; align-items: flex-start; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; }
+  .game img { width: 104px; height: 104px; border-radius: 22px; flex: none; box-shadow: 0 2px 6px rgba(43, 29, 18, .25); }
+  .game h3 { font-family: 'UnifrakturMaguntia', serif; font-weight: 400; color: var(--red); font-size: 32px; margin: 0; line-height: 1.1; }
+  .game .sub { margin: 2px 0 8px; color: var(--soft); font-style: italic; }
+  .game p { margin: 0 0 10px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 6px; }
+  .btn { display: inline-block; background: var(--ink); color: #fbf4e0; text-decoration: none; border-radius: 10px; padding: 8px 16px; font-weight: 600; }
+  a { color: var(--red); }
+  footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--rule); text-align: center; color: var(--soft); font-size: 16px; }
+  @media (max-width: 520px) { .game { flex-direction: column; align-items: center; text-align: center; } .links { justify-content: center; } h1 { font-size: 44px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+      <!-- an anvil under a small crown: the forge's mark -->
+      <path d="M22 23l4-8 5 6 3-9 3 9 5-6 4 8z" fill="#c99a2e" stroke="#2b1d12" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M4 29Q11 27 17 27H50V34H45Q41 34 39 40V44H44L47 51H15L18 44H24V40Q22 35 17 34Q10 33 4 29Z" fill="#2b1d12"/>
+    </svg>
+    <h1>Collins Forge</h1>
+    <p class="tag">Independent games, made in Illinois</p>
+  </header>
+
+  <h2>Our games</h2>
+  <section class="game">
+    <img src="img/mud-crowns.png" alt="Mud &amp; Crowns app icon">
+    <div>
+      <h3>Mud &amp; Crowns</h3>
+      <p class="sub">Medieval Life Simulator for iPhone</p>
+      <p>Live a whole life in a medieval kingdom, one year at a time. Farm, trade, sail, fight and scheme
+        your way from the mud to the crown, then carry on as your heir.</p>
+      <p>The <b>Myths &amp; Crowns</b> add-on brings dwarves, elves and orcs, a bigger world, and the Road.</p>
+      <div class="links">
+        <a class="btn" id="store" href="Mud-Crowns/">Get it on the App Store</a>
+        <a href="Mud-Crowns/support.html">Help and support</a>
+        <a href="Mud-Crowns/privacy.html">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+
+  <h2>About us</h2>
+  <p>Collins Forge LLC is a small, independent game studio in Illinois. We make games you can live in:
+    full of choices, history and a little mud. Our games collect no personal data and show no ads.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, bugs or ideas? Visit the <a href="Mud-Crowns/support.html">Mud &amp; Crowns help page</a>.</p>
+
+  <footer>© 2026 Collins Forge LLC · Illinois, USA</footer>
+</main>
+<script>
+  // The button asks Apple for the game's App Store page. Until Apple answers (or if it can't), it opens the game's own page here.
+  window.mcStore = function (r) { var a = r && r.results && r.results[0]; if (a && a.trackViewUrl) document.getElementById('store').href = a.trackViewUrl; };
+  (function () { var s = document.createElement('script'); s.src = 'https://itunes.apple.com/lookup?bundleId=com.brennencol.mudcrowns&country=us&callback=mcStore'; document.head.appendChild(s); })();
+</script>
+</body>
+</html>
